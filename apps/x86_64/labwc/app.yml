@@ -1,0 +1,44 @@
+# YAML build file
+# nx-apphub-cli 2026 (c) Nitrux Latinoamericana S.C.
+
+buildinfo:
+  name: labwc
+  version: 0.20.2-1
+  binarypath: /usr/bin/labwc
+  os-target: 7.0.0
+  distrorepo:
+    - distro: debian-snapshot
+      snapshot: 20261013T082854Z
+      release: testing
+      arch: amd64
+      components:
+        - main
+  deps:
+    - libcairo2
+    - libglib2.0-0t64
+    - libinput10
+    - libpango-1.0-0
+    - libpangocairo-1.0-0
+    - libpixman-1-0
+    - libpng16-16t64
+    - librsvg2-2
+    - libsfdo0
+    - libwlroots-0.20
+    - libxcb-ewmh2
+    - libxkbcommon0
+    - libxml2-16
+    - labwc
+  runtime: uruntime
+
+apprunconf:
+  exec: /usr/bin/labwc
+  setpath: /usr/bin
+  setlibpath: /usr/lib
+  envvars: {}
+
+sandbox:
+  type: none
+
+integration:
+  type: wm
+  launcher: labwc.desktop

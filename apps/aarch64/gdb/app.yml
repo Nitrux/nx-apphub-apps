@@ -1,0 +1,55 @@
+# YAML build file
+# nx-apphub-cli 2026 (c) Nitrux Latinoamericana S.C.
+
+buildinfo:
+  name: gdb
+  version: 18.1-3
+  binarypath: /usr/bin/gdb
+  os-target: 7.0.0
+  distrorepo:
+    - distro: debian-snapshot
+      snapshot: 20261013T082854Z
+      release: testing
+      arch: arm64
+      components:
+        - main
+  deps:
+    - libdebuginfod1t64
+    - libexpat1
+    - libgmp10
+    - liblzma5
+    - libmpfr6
+    - libncursesw6
+    - libpython3.14
+    - libreadline8t64
+    - libsource-highlight4t64
+    - libtinfo6
+    - libxxhash0
+    - libzstd1
+    - zlib1g
+    - gdb
+  runtime: uruntime
+
+apprunconf:
+  exec: /usr/bin/gdb
+  setpath: /usr/bin
+  setlibpath: /usr/lib
+  envvars: {}
+
+sandbox:
+  type: bwrap
+  ro-root: true
+  dev: true
+  proc: true
+  die-with-parent: true
+  bind:
+    - "$HOME:$HOME"
+    - ~/.config:~/.config
+    - ~/.local:~/.local
+    - /tmp:/tmp
+  bwrap-env:
+    - HOME: "$HOME"
+    - LANG: "en_US.UTF-8"
+
+integration:
+  type: cli
