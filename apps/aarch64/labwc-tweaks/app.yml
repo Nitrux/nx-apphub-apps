@@ -5,10 +5,10 @@ buildinfo:
   name: labwc-tweaks
   version: 0.1.0-2
   binarypath: /usr/bin/labwc-tweaks
-  os-target: 7.0.0
+  os-target: 7.1.0
   distrorepo:
     - distro: debian-snapshot
-      snapshot: 20261013T082854Z
+      snapshot: 20261105T143010Z
       release: testing
       arch: arm64
       components:

@@ -3,12 +3,12 @@
 
 buildinfo:
   name: kitty
-  version: 0.47.4-1+b1
+  version: 0.48.2-1.1
   binarypath: /usr/bin/kitty
-  os-target: 7.0.0
+  os-target: 7.1.0
   distrorepo:
     - distro: debian-snapshot
-      snapshot: 20261013T082854Z
+      snapshot: 20261105T143010Z
       release: testing
       arch: amd64
       components:

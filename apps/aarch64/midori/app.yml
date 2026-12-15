@@ -5,7 +5,7 @@ buildinfo:
   name: midori
   version: 11.9-0
   binarypath: /opt/midori/midori
-  os-target: 7.0.0
+  os-target: 7.1.0
   distrorepo:
     - distro: nitrux
       release: duke

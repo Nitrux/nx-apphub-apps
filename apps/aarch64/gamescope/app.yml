@@ -3,12 +3,12 @@
 
 buildinfo:
   name: gamescope
-  version: 3.16.24+ds-1
+  version: 3.16.24+ds-2
   binarypath: /usr/games/gamescope
-  os-target: 7.0.0
+  os-target: 7.1.0
   distrorepo:
     - distro: debian-snapshot
-      snapshot: 20261013T082854Z
+      snapshot: 20261105T143010Z
       release: testing
       arch: arm64
       components:

@@ -3,12 +3,12 @@
 
 buildinfo:
   name: vim
-  version: 2:9.2.0461-1
+  version: 2:9.2.0858-1
   binarypath: /usr/bin/vim.basic
-  os-target: 7.0.0
+  os-target: 7.1.0
   distrorepo:
     - distro: debian-snapshot
-      snapshot: 20261013T082854Z
+      snapshot: 20261105T143010Z
       release: testing
       arch: amd64
       components:

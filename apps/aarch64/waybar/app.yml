@@ -3,12 +3,12 @@
 
 buildinfo:
   name: waybar
-  version: 0.15.0-1
+  version: 0.15.0-1+b1
   binarypath: /usr/bin/waybar
-  os-target: 7.0.0
+  os-target: 7.1.0
   distrorepo:
     - distro: debian-snapshot
-      snapshot: 20261013T082854Z
+      snapshot: 20261105T143010Z
       release: testing
       arch: arm64
       components:

@@ -5,7 +5,7 @@ buildinfo:
   name: matugen
   version: 4.1.0ppa10
   binarypath: /usr/bin/matugen
-  os-target: 7.0.0
+  os-target: 7.1.0
   distrorepo: 
     - distro: nitrux
       release: duke

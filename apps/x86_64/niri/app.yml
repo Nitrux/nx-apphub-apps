@@ -5,7 +5,7 @@ buildinfo:
   name: niri
   version: 26.04
   binarypath: /usr/bin/niri
-  os-target: 7.0.0
+  os-target: 7.1.0
   distrorepo: 
     - distro: nitrux
       release: duke
